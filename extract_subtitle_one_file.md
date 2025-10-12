@@ -3,11 +3,14 @@
 Para listar as streams (faixas de vídeo, áudio e legendas) de um arquivo de mídia, você pode usar o seguinte comando no ffmpeg:
 
 ```shell
-input_file="nome_video.mkv"
-ffmpeg -i "$input_file"
+ffmpeg -i movie.mp4
 ```
 Procure no retorno do comando a lista de Streams.
 
+## Listar as Legendas
+```shell
+ffprobe -v error -select_streams s -show_entries stream=index:stream_tags=language,title -of csv=p=0 movie.mp4
+```
 
 ## Extrair Legenda
 
@@ -15,8 +18,7 @@ Procure no retorno do comando a lista de Streams.
 ( Stream #0:2(eng): Subtitle: subrip (srt) (default) )
 ```shell
 
-input_file="meu_video.mp4"
-ffmpeg -i "$input_file" -c copy -map 0:s:0 "${input_file%.*}.srt"
+ffmpeg -i movie.mp4 -c copy -map 0:s:0 "sub.srt"
 
 ```
 
