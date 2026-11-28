@@ -2,7 +2,7 @@
 Extract a subtitle stream from a video file using ffmpeg.
 
 # Inputs
-- Ask the user for the video filename (files are in `/Users/pedrojesus/Movies`) using AskUserQuestion.
+- Ask the user for the video filename (files are in `~/Movies`) using AskUserQuestion.
 
 # Steps
 1. List available subtitle streams:
@@ -17,10 +17,10 @@ Extract a subtitle stream from a video file using ffmpeg.
    ```
 
 # Outputs
-- Saved in `/Users/pedrojesus/Movies` (same folder as the source).
+- Saved in `~/Movies` (same folder as the source).
 - Named `<video_basename>.<language_tag>.<extension>`, where extension matches the stream format (`.srt`, `.ass`, etc.).
 - Example: `movie.mkv` with English SRT stream → `movie.eng.srt`.
 
 # Acceptance criteria
-- Output file exists in `/Users/pedrojesus/Movies` with the correct name and extension.
+- Output file exists in `~/Movies` with the correct name and extension.
 - File content is the raw subtitle stream (no re-encoding).
