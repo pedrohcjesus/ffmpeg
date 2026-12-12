@@ -1,6 +1,6 @@
 # Legendas de filmes e séries
 
-Extrai a legenda de um vídeo com o ffmpeg e traduz para o português brasileiro. Os vídeos ficam em `~/Movies` (fora do espaço de trabalho); a legenda sai ao lado do vídeo.
+Pega a legenda que o vídeo já tem (em inglês ou outra língua), traduz para o português brasileiro e coloca como nova faixa dentro do próprio vídeo. Os vídeos ficam em `~/Movies` (fora do espaço de trabalho).
 
 ## Estrutura
 
@@ -19,4 +19,4 @@ legendas-de-filmes-e-series/
 
 ## Como usar
 
-Abra uma conversa do Claude Code nesta pasta e diga o filme ou série. O líder (`legendas-lead`) extrai a legenda pela skill `extract-subtitle` e o tradutor (`legendas-brazilian-portuguese-translator`) entrega o arquivo traduzido.
+Em qualquer conversa do Claude Code do espaço, peça a legenda em português dizendo o filme ou série. Quem pedir só a extração recebe o `.srt` ao lado do vídeo.
